@@ -1,6 +1,6 @@
 cask "sieve" do
-  version "1.0.9"
-  sha256 "ec1e425da39c739c711af3437d6db583b8ed11c576dea8b69491d60964749ff5"
+  version "1.0.10"
+  sha256 "f668f4536f4969c1bab638ce2de87f0c210861337fdc50c53d93e2198172dcf1"
 
   url "https://github.com/pilinux/sieve/releases/download/v#{version}/Sieve.zip"
   name "Sieve"
